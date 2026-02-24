@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>animeshiro</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+header {
+    background: #111;
+    padding: 18px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    border-bottom: 2px solid #222;
+}
+
+.container {
+    padding: 20px;
+}
+
+.anime-card {
+    background: #1a1a1a;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.anime-card:hover {
+    background: #222;
+}
+
+button {
+    background: #6c5ce7;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #5a4bcf;
+}
+
+.video-player {
+    margin-top: 15px;
+    display: none;
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    animeshiro
+</header>
+
+<div class="container">
+
+    <div class="anime-card">
+        <h3>Моё аниме</h3>
+        <p>Серия 1</p>
+        <button onclick="showVideo()">Смотреть</button>
+
+        <div class="video-player" id="player">
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function showVideo() {
+    document.getElementById("player").style.display = "block";
+}
+</script>
+
+</body>
+</html>
